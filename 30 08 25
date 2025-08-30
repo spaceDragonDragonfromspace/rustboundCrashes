@@ -1,0 +1,40 @@
+Running on 64 bit Windows 10.0.19045.0 with 16303 MB RAM
+Game Version: v1.21.0 (Stable)
+8/30/2025 12:13:56 PM: Critical error occurred in the following mod: rustboundmagic@3.0.4
+Loaded Mods: autotoolbar@0.1.2, Beamium@1.1.0, catchledge@0.5.2, darcesdriftersredone@1.2.3, dodgemaster@1.2.3, freelook@1.0.3, 
+[m00ngrass@1.0.7], overhaullib@1.1.4, playermodellib@0.1.28, rotlotloot@1.2.0, shelfobsessed@1.6.1, slowwalkmod@1.2.5, tankardsandgoblets@1.2.1, 
+game@1.21.0, vsimgui@1.1.12, abcsredux@2.0.5, alchemy@1.7.13, apelanterns@1.3.1, attributerenderinglibrary@2.1.0, betterruins@0.5.0, 
+bettertraders@0.1.0, carryon@1.10.1, combatoverhaul@0.7.1, configlib@1.10.1, danatweaks@3.5.1, extrainfo@1.10.0, herbarium@1.4.0, 
+krpgenchantment@1.1.2, krpgwands@0.6.1, maltiezcrossbows@1.5.1, maltiezfirearms@1.2.0, spearexpantion@0.3.6, pomnotes@0.7.5, 
+!// I made sure to get rid of previous versions of the mod like the description mentioned to no luck;
+rustboundmagic@3.0.4, smithingplus@1.7.1, statushudcont@3.3.1, th3dungeon@0.4.4, toolsanimations@1.2.2, toolsmith@1.2.7, 
+creative@1.21.0, survival@1.21.0, windchimes@1.3.0, armory@1.1.1, em@3.3.0, morearrows@1.1.1, quiversandsheaths@0.3.3, 
+tabards@0.2.1, wildcrafttree@1.3.2, xinvtweaks@1.8.1, tabatdsemblems@0.0.1, tailorsdelight@2.0.0
+!// since the crash has only so far happened on creating a new world/on loading chunks, I have a feeling that maybe the vegetation mods might be clashing?
+!// maybe [KRPG Enchantments]? perhaps to my detriment, I am not yet properly versed in modding VS but everyone in the modding scene is so creative that I can't help but add a lot of mods ^^'
+System.Exception: Can't create itemstack without item!
+   at Vintagestory.API.Common.ItemStack..ctor(Item item, Int32 stacksize) in VintagestoryApi\Common\Collectible\ItemStack.cs:line 227
+   at rustboundmagic.src.common.item.ItemToolThaumicFoundryTabletRM.GetHeldItemInfo(ItemSlot inSlot, StringBuilder dsc, IWorldAccessor world, Boolean withDebugInfo) in 
+     C:\Users\Vies\Documents\GitHub\Mods-VintageStoryNet7\Mod-RustboundMagic\rustboundmagic\src\common\item\tool\ItemToolThaumicFoundryTabletRM.cs:line 158
+   at Vintagestory.GameContent.GuiHandbookItemStackPage..ctor(ICoreClientAPI capi, ItemStack stack) in VSSurvivalMod\Systems\Handbook\Gui\GuiHandbookItemStackPage.cs:line 35
+   at Vintagestory.GameContent.ModSystemSurvivalHandbook.onCreatePagesAsync() in VSSurvivalMod\Systems\Handbook\SurvivalHandbook.cs:line 115
+   at Vintagestory.GameContent.GuiDialogHandbook.LoadPages_Async() in VSSurvivalMod\Systems\Handbook\Gui\GuiDialogHandbook.cs:line 417
+   at Vintagestory.API.Common.TyronThreadPool.<>c__DisplayClass13_0.<QueueTask>b__0(Object a) in VintagestoryApi\Common\TyronThreadPool.cs:line 131
+   at System.Threading.ThreadPoolWorkQueue.Dispatch()
+   at System.Threading.PortableThreadPool.WorkerThread.WorkerThreadStart()
+
+!// I won't yap a whole lot I'm sure it's unwelcome but I'm a huge rustbound fan and have been watching plenty videos about it until I could finally get my hands on a copy of VS
+!// so I wanted to post and ask about this for the sake of supporting the mod
+Event Log entries for Vintagestory.exe, the latest 1
+==================================
+{ TimeGenerated = 8/13/2025 8:03:31 PM, Site = , Source = Application Error, Message = Faulting application name: Vintagestory.exe, version: 1.21.0.0, time stamp: 0x67fe0000
+Faulting module name: openal32.dll, version: 1.23.0.0, time stamp: 0x63dd31ad
+Exception code: 0x40000015
+Fault offset: 0x00000000000df046
+Faulting process id: 0x14ec
+Faulting application start time: 0x01dc0c7c119a3f0f
+Faulting application path: E:\Vintagestory\Vintagestory.exe
+Faulting module path: E:\Vintagestory\Lib\openal32.dll
+Report Id: 6c79108c-acd1-4ff8-8884-150fb178e53c
+Faulting package full name: 
+Faulting package-relative application ID:  }
